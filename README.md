@@ -1,2 +1,1 @@
-# vercel-gemini-proxy
-Gemini反代
+# Vercel Gemini API Reverse Proxy
